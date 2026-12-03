@@ -20,7 +20,7 @@ title = "Ecem Alakus"
   links = [
     { linkedin = "https://www.linkedin.com/in/ecemalakus/" },
     { github = "https://github.com/ecemalakus" },
-    { email = "ecemalakus@gmail.com" },
+    { email = "mailto:ecemalakus@gmail.com" },
     { medium = "https://medium.com/@ecemalakus05" },
     { substack = "https://substack.com/@ecemalakus" },
   ]
