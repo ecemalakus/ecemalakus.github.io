@@ -14,7 +14,7 @@ title = "Ecem Alakus"
 
 [params.author]
   name = "Ecem Alakus"
-  image = "img/avatar.png"
+  image = "img/avatar.jpg"
   headline = "IT Audit · GRC · Data Privacy · AI Governance"
   bio = "Building a career in IT Audit, GRC and Data Privacy. I write practical notes and hands-on case studies as I learn."
   links = [

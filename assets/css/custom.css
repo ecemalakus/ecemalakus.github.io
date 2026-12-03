@@ -12,3 +12,12 @@ span.rounded-md.border.border-primary-400 {
   background: rgba(var(--color-secondary-400), 0.30);
   color: rgb(242, 235, 216);
 }
+
+/* Profile photo on the home page: larger circle */
+article header img.rounded-full.h-36 {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 9999px;
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,45 @@
+{{- /*
+  Substack integration.
+  Reads the RSS feed set in config/_default/params.toml (substackFeed) at build time
+  and lists every Substack post on this site. Each entry links to the original post
+  on Substack. If the feed is missing or can't be read, the site still builds normally.
+*/ -}}
+{{- with site.Params.substackFeed -}}
+  {{- $url := . -}}
+  {{- with try (resources.GetRemote $url) -}}
+    {{- with .Err -}}
+      {{- warnf "Substack: could not fetch %s (%s)" $url . -}}
+    {{- else with .Value -}}
+      {{- with try (transform.Unmarshal .) -}}
+        {{- with .Err -}}
+          {{- warnf "Substack: %s is not a readable RSS feed yet" $url -}}
+        {{- else with .Value -}}
+          {{- $items := slice -}}
+          {{- with .channel -}}{{- with .item -}}
+            {{- if reflect.IsMap . -}}{{- $items = slice . -}}{{- else -}}{{- $items = . -}}{{- end -}}
+          {{- end -}}{{- end -}}
+          {{- range $items -}}
+            {{- $link := .link -}}
+            {{- $slug := path.Base (strings.TrimSuffix "/" $link) | urlize -}}
+            {{- $params := dict "externalUrl" $link "source" "substack" "showReadingTime" false -}}
+            {{- with .enclosure -}}{{- with index . "-url" -}}
+              {{- $params = merge $params (dict "featureimage" .) -}}
+            {{- end -}}{{- end -}}
+            {{- $summary := .description | default "" | plainify -}}
+            {{- $page := dict
+                "kind" "page"
+                "path" (printf "substack/%s" $slug)
+                "title" (.title | plainify)
+                "dates" (dict "date" (time.AsTime .pubDate))
+                "summary" $summary
+                "content" (dict "mediaType" "text/markdown" "value" $summary)
+                "params" $params
+                "build" (dict "render" "never" "list" "always")
+            -}}
+            {{- $.AddPage $page -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

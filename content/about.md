@@ -21,4 +21,4 @@ On this site I share what I learn as practical notes and hands-on case studies. 
 
 **I'm open to graduate and junior roles** in IT Audit, Digital Assurance, Technology Risk and GRC in Switzerland.
 
-Get in touch on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/) or by [email](mailto:YOUR-EMAIL@example.com).
+Get in touch on [LinkedIn](https://www.linkedin.com/in/ecemalakus/) or by [email](mailto:ecemalakus@gmail.com).

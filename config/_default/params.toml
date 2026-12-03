@@ -5,6 +5,13 @@ autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = true
 mainSections = ["posts", "projects"]
+
+# Substack: posts from this feed are listed under Posts and link to Substack.
+substackFeed = "https://ecemalakus.substack.com/feed"
+hotlinkFeatureImage = true
+# Show the profile photo uncropped
+disableImageOptimization = true
+
 disableTextInHeader = false
 defaultSocialImage = "/open-graph.jpg"
 
