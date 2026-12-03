@@ -1,0 +1,53 @@
+:root {
+  --color-neutral: 240, 235, 224;
+  --color-neutral-50: 245, 246, 240;
+  --color-neutral-100: 240, 235, 224;
+  --color-neutral-200: 226, 219, 205;
+  --color-neutral-300: 198, 190, 175;
+  --color-neutral-400: 172, 162, 152;
+  --color-neutral-500: 145, 133, 128;
+  --color-neutral-600: 120, 109, 108;
+  --color-neutral-700: 95, 85, 89;
+  --color-neutral-800: 82, 72, 77;
+  --color-neutral-900: 46, 40, 43;
+  --color-primary-50: 245, 242, 243;
+  --color-primary-100: 234, 228, 230;
+  --color-primary-200: 211, 201, 205;
+  --color-primary-300: 181, 168, 174;
+  --color-primary-400: 145, 133, 128;
+  --color-primary-500: 116, 104, 108;
+  --color-primary-600: 82, 72, 77;
+  --color-primary-700: 67, 58, 63;
+  --color-primary-800: 53, 46, 50;
+  --color-primary-900: 38, 33, 37;
+  --color-secondary-50: 250, 246, 242;
+  --color-secondary-100: 242, 234, 226;
+  --color-secondary-200: 226, 211, 198;
+  --color-secondary-300: 205, 184, 166;
+  --color-secondary-400: 182, 158, 137;
+  --color-secondary-500: 156, 131, 112;
+  --color-secondary-600: 127, 104, 88;
+  --color-secondary-700: 99, 79, 67;
+  --color-secondary-800: 71, 57, 48;
+  --color-secondary-900: 46, 36, 30;
+}
+.dark {
+  --color-neutral: 245, 246, 240;
+  --color-neutral-50: 255, 255, 255;
+  --color-neutral-100: 250, 249, 245;
+  --color-neutral-200: 245, 246, 240;
+  --color-neutral-300: 240, 235, 224;
+  --color-neutral-400: 226, 219, 205;
+  --color-neutral-500: 198, 190, 175;
+  --color-neutral-600: 110, 100, 104;
+  --color-neutral-700: 96, 86, 91;
+  --color-neutral-800: 82, 72, 77;
+  --color-neutral-900: 62, 54, 58;
+  --color-primary-200: 242, 234, 226;
+  --color-primary-300: 226, 211, 198;
+  --color-primary-400: 205, 184, 166;
+  --color-primary-500: 182, 158, 137;
+}
+.dark img.rounded-full.h-36 {
+  box-shadow: 0 0 0 3px rgb(182, 158, 137);
+}

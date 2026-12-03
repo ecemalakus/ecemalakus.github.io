@@ -1,0 +1,24 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "Ecem Alakus"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "IT Audit · GRC · Data Privacy · AI Governance — notes and case studies by Ecem Alakus."
+  copyright = "© 2026 Ecem Alakus"
+
+[params.author]
+  name = "Ecem Alakus"
+  image = "img/avatar.png"
+  headline = "IT Audit · GRC · Data Privacy · AI Governance"
+  bio = "Building a career in IT Audit, Technology Risk and GRC in Switzerland. I write practical notes and hands-on case studies as I learn."
+  links = [
+    { linkedin = "https://www.linkedin.com/in/YOUR-LINKEDIN/" },
+    { github = "https://github.com/YOUR-GITHUB" },
+    { email = "mailto:YOUR-EMAIL@example.com" },
+  ]
