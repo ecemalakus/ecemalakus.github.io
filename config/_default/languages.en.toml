@@ -16,9 +16,11 @@ title = "Ecem Alakus"
   name = "Ecem Alakus"
   image = "img/avatar.png"
   headline = "IT Audit · GRC · Data Privacy · AI Governance"
-  bio = "Building a career in IT Audit, Technology Risk and GRC in Switzerland. I write practical notes and hands-on case studies as I learn."
+  bio = "Building a career in IT Audit, GRC and Data Privacy. I write practical notes and hands-on case studies as I learn."
   links = [
-    { linkedin = "https://www.linkedin.com/in/YOUR-LINKEDIN/" },
-    { github = "https://github.com/YOUR-GITHUB" },
-    { email = "mailto:YOUR-EMAIL@example.com" },
+    { linkedin = "https://www.linkedin.com/in/ecemalakus/" },
+    { github = "https://github.com/ecemalakus" },
+    { email = "ecemalakus@gmail.com" },
+    { medium = "mailto:YOUR-EMAIL@example.com" },
+    { substack = "https://substack.com/@ecemalakus" },
   ]
